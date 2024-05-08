@@ -17,7 +17,7 @@ The SmartDots application expects that the information about specimens and their
 
 The basic system that could support the SmartDots API can be summarised in the following diagram.
 
-![api_drawing](https://github.com/ices-eg/SmartDots/assets/1110182/118c7ff1-b4ad-40f3-98e5-3975a4c9bc52)
+![api_drawing](https://github.com/ices-eg/SmartDots/assets/1110182/f904a1be-cfd7-455b-bf73-2aaf09645d00)
 
 Examples of systems that support the SamrtDots API include DFO Dots, DTU Dots, ...
 
