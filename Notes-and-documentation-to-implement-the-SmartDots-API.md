@@ -8,7 +8,7 @@ Doing so enables independent use of the SmartDots client application without a d
 
 Motivation to create such a server includes desire to have autonomy over server performance, account management, etc.
 
-The technical details of the SmartDots Application Programming Interface can be found in the ICES library. [Link to SmartDots Web API – Technical documentation](https://ices-library.figshare.com/articles/report/SmartDots_Web_API_-_Technical_documentation/18624023)
+The technical details of the SmartDots Application Programming Interface can be found in the ICES library. [Link to SmartDots Web API – Technical documentation](https://github.com/ices-eg/SmartDots/blob/master/Documentation/Web%20API/Smartdots%20Maturity%20Web%20API%20documentation%20v202302.pdf)
 
 # Requirements to support the SmartDots API
 
